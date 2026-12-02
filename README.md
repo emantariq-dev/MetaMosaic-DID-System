@@ -7,18 +7,47 @@ MetaMosaic is a secure identity management system designed for the metaverse.
 It leverages blockchain technology, Decentralized Identifiers (DIDs), and Zero-Knowledge Proofs (ZKP) to provide privacy-preserving, tamper-proof, and verifiable digital identities for users in virtual reality environments.
 
 
+---
+
+## 🔹 Application Screenshots
+
+### 1. Dashboard
+![Dashboard](screenshots/Dasboard.PNG)
+
+### 2. DID Creation
+![DID Creation](screenshots/DID-Creation.PNG)
+
+### 3. DID Verification
+![DID Verification](screenshots/DID-Verify.PNG)
+
+### 4. Zero-Knowledge Proof Verification
+![ZKP Verification](screenshots/ZKP-Verification.PNG)
+
+### 5. Token Verification
+![Token Verification](screenshots/Token-Verification.PNG)
+
+### 6. VR Student Interface
+![VR Student](screenshots/VR-Student.PNG)
+
+### 7. VR Teacher Interface
+![VR Teacher](screenshots/VR-Teacher.PNG)
+
+---
+
+
+
 ## 🔹 Project Structure
 
 ```text
 MetaMosaic-DID-System/
-├─ Dashboard/             # React.js frontend dashboard for DID management
-├─ Truffle/               # Solidity smart contracts and deployment scripts
-├─ VR classroom/          # VR App integration files
-├─ compute.js             # Script to compute ZKP inputs
-├─ mergeInputsIntoProof.js # Merges ZKP inputs with proof files
-├─ README.md              # Project documentation
-└─ contracts/             # Smart contracts (Verifier.sol, DIDRegistry.sol, etc.)
-```
+├── Dashboard/                  # React.js frontend dashboard for DID management
+├── Truffle/                    # Solidity smart contracts and deployment scripts
+├── VR classroom/               # VR application integration files
+├── contracts/                  # Smart contracts (Verifier.sol, DIDRegistry.sol, etc.)
+├── screenshots/                # Application screenshots
+├── compute.js                  # Script to compute ZKP inputs
+├── mergeInputsIntoProof.js     # Merges ZKP inputs with proof files
+└── README.md                   # Project documentation
 
 ## 🔹 Features
 
