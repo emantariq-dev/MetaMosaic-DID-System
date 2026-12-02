@@ -12,25 +12,25 @@ It leverages blockchain technology, Decentralized Identifiers (DIDs), and Zero-K
 ## 🔹 Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/Dasboard.PNG)
+![Dashboard](screenshots/Dasboard.png)
 
 ### 2. DID Creation
-![DID Creation](screenshots/DID-Creation.PNG)
+![DID Creation](screenshots/DID-Creation.png)
 
 ### 3. DID Verification
-![DID Verification](screenshots/DID-Verify.PNG)
+![DID Verification](screenshots/DID-Verify.png)
 
 ### 4. Zero-Knowledge Proof Verification
-![ZKP Verification](screenshots/ZKP-Verification.PNG)
+![ZKP Verification](screenshots/ZKP-Verification.png)
 
 ### 5. Token Verification
-![Token Verification](screenshots/Token-Verification.PNG)
+![Token Verification](screenshots/Token-Verification.png)
 
 ### 6. VR Student Interface
-![VR Student](screenshots/VR-Student.PNG)
+![VR Student](screenshots/VR-Student.png)
 
 ### 7. VR Teacher Interface
-![VR Teacher](screenshots/VR-Teacher.PNG)
+![VR Teacher](screenshots/VR-Teacher.png)
 
 ---
 
