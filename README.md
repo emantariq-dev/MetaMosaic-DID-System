@@ -12,7 +12,7 @@ It leverages blockchain technology, Decentralized Identifiers (DIDs), and Zero-K
 ## 🔹 Application Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/Dasboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### 2. DID Creation
 ![DID Creation](screenshots/DID-Creation.png)
@@ -35,7 +35,6 @@ It leverages blockchain technology, Decentralized Identifiers (DIDs), and Zero-K
 ---
 
 
-
 ## 🔹 Project Structure
 
 ```text
@@ -48,6 +47,7 @@ MetaMosaic-DID-System/
 ├── compute.js                  # Script to compute ZKP inputs
 ├── mergeInputsIntoProof.js     # Merges ZKP inputs with proof files
 └── README.md                   # Project documentation
+```
 
 ## 🔹 Features
 
