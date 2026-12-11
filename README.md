@@ -23,6 +23,7 @@ By using blockchain-based identity records and smart contract functionality, Met
 7. [Configuration](#configuration)
 8. [Running the Application](#running-the-application)
 9. [Project Scope](#project-scope)
+10. [Docker Usage](#docker-usage)
 
 ---
 
@@ -84,21 +85,24 @@ MetaMosaic combines the frontend application, blockchain smart contracts, and ze
 | Ethereum / Ganache | Provides the blockchain environment for smart contract interactions and local development. |
 | Web3.js | Connects the frontend application with blockchain functionality. |
 | ZoKrates | Supports zero-knowledge proof generation and verification workflows. |
+| Docker | Provides the containerized environment used to run ZoKrates for ZKP implementation. |
 | VR Interfaces | Provide student and teacher interfaces for virtual classroom scenarios. |
 
 ### Identity Verification Workflow
 
 1. **DID Creation:** A user initiates identity registration through the application. The smart contract records the identity associated with the user's blockchain address.
+   
+2. **ZoKrates Environment:** Docker was used to run ZoKrates in a containerized environment for the Zero-Knowledge Proof workflow.
 
-2. **Proof Generation:** The user generates a Zero-Knowledge Proof using the proof-generation workflow. The proof is designed to demonstrate knowledge of the required secret without revealing the secret itself.
+3. **Proof Generation:** The user generates a Zero-Knowledge Proof using the proof-generation workflow. The proof is designed to demonstrate knowledge of the required secret without revealing the secret itself.
 
-3. **Proof Submission:** The generated proof and its associated public inputs are submitted for verification.
+4. **Proof Submission:** The generated proof and its associated public inputs are submitted for verification.
 
-4. **Smart Contract Verification:** The verifier contract processes the submitted proof. The DID registry uses the verification result to support identity verification.
+5. **Smart Contract Verification:** The verifier contract processes the submitted proof. The DID registry uses the verification result to support identity verification.
 
-5. **Administrative Management:** Authorized administrators can verify or revoke registered identities through the smart contract functionality and application dashboard.
+6. **Administrative Management:** Authorized administrators can verify or revoke registered identities through the smart contract functionality and application dashboard.
 
-6. **Identity Status:** The application can retrieve identity status, including verified, unverified, and revoked states.
+7. **Identity Status:** The application can retrieve identity status, including verified, unverified, and revoked states.
 
 ---
 
@@ -114,6 +118,7 @@ MetaMosaic combines the frontend application, blockchain smart contracts, and ze
 | Smart Contract Framework | Truffle |
 | Blockchain Integration | Web3.js, Ethers.js |
 | Zero-Knowledge Proof Framework | ZoKrates |
+| Containerization | Docker |
 | Cryptographic Hashing | MiMC |
 | Data Visualization | Chart.js, Recharts |
 | HTTP Requests | Axios |
@@ -248,6 +253,7 @@ Install the following tools before proceeding:
 - [Ganache](https://archive.trufflesuite.com/ganache/) – for running a local Ethereum-compatible blockchain.
 - [Truffle](https://archive.trufflesuite.com/truffle/) – for compiling and managing smart contracts.
 - [MetaMask](https://metamask.io/) – if using browser wallet integration.
+- [Docker](https://www.docker.com/) – for running ZoKrates in a containerized environment.
 
 ### 1. Clone the Repository
 
@@ -331,6 +337,18 @@ npm install
 The React application uses Create React App through `react-scripts`.
 
 ---
+
+## Docker Usage
+
+Docker was used to run ZoKrates in a containerized environment as part of the Zero-Knowledge Proof implementation.
+
+The containerized environment supported the ZKP workflow, including proof generation and verification, without requiring ZoKrates to be installed directly on the host system.
+
+### Purpose of Docker in MetaMosaic
+
+- Ran the ZoKrates environment inside a Docker container.
+- Used the containerized environment for Zero-Knowledge Proof implementation.
+- Supported the proof-generation and verification workflow used by the application.
 
 ## Configuration
 
